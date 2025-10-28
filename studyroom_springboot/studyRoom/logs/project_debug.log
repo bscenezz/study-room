@@ -1,0 +1,763 @@
+2024-12-20 00:08:33.169 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 00:08:33.182 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 00:08:33.185 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 00:08:33.185 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 00:08:33.186 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 00:08:33.188 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 00:08:33.188 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 00:08:33.189 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 00:08:33.190 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 00:22:19.302 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_id,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_id = ?)
+2024-12-20 00:22:19.317 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: 1(Integer)
+2024-12-20 00:22:19.328 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 00:23:45.373 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_id,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_id = ?)
+2024-12-20 00:23:45.390 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: 1(Integer)
+2024-12-20 00:23:45.402 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 00:37:24.875 DEBUG --- [nio-8081-exec-3] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_id,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_id = ?)
+2024-12-20 00:37:24.876 DEBUG --- [nio-8081-exec-3] c.g.s.r.S.selectList                     : ==> Parameters: 1(Integer)
+2024-12-20 00:37:24.877 DEBUG --- [nio-8081-exec-3] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 00:40:03.213 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 00:40:03.214 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 00:40:03.220 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 00:54:01.779 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 00:54:01.792 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 00:54:01.804 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 00:56:21.697 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 00:56:21.698 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 00:56:21.699 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 00:57:31.905 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 00:57:31.906 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 00:57:31.908 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 00:58:54.856 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 00:58:54.869 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 00:58:54.881 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:12:54.230 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (useName) = ?)
+2024-12-20 01:12:54.244 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:14:04.990 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (useName = ?)
+2024-12-20 01:14:05.004 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:14:47.320 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (use_name = ?)
+2024-12-20 01:14:47.336 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:15:47.362 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 01:15:47.373 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:15:47.384 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 01:19:13.553 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:19:13.554 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:19:13.556 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:19:15.717 DEBUG --- [nio-8081-exec-4] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 01:19:15.718 DEBUG --- [nio-8081-exec-4] c.g.s.r.S.selectList                     : ==> Parameters: undefined(String)
+2024-12-20 01:19:15.719 DEBUG --- [nio-8081-exec-4] c.g.s.r.S.selectList                     : <==      Total: 0
+2024-12-20 01:19:56.585 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 01:19:56.586 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==> Parameters: undefined(String)
+2024-12-20 01:19:56.587 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : <==      Total: 0
+2024-12-20 01:20:12.302 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:20:12.303 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:20:12.305 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:21:20.265 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:21:20.265 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:21:20.266 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:23:41.336 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:23:41.337 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:23:41.338 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:25:46.760 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:25:46.761 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:25:46.762 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:25:48.093 DEBUG --- [io-8081-exec-10] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 01:25:48.094 DEBUG --- [io-8081-exec-10] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:25:48.097 DEBUG --- [io-8081-exec-10] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 01:25:56.475 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:25:56.476 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:25:56.477 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:25:56.479 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:25:56.479 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:25:56.482 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:25:56.483 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:25:56.483 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:25:56.484 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:26:35.051 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:26:35.052 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:26:35.053 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:26:35.053 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:26:35.054 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:26:35.055 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:26:35.056 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:26:35.056 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:26:35.057 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:32:37.603 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 01:32:37.605 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:32:37.608 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 01:32:40.033 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:32:40.033 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:32:40.035 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:32:40.035 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:32:40.035 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:32:40.036 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:32:40.037 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:32:40.037 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:32:40.038 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:32:41.242 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 01:32:41.243 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 01:32:41.245 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 01:41:41.491 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:41:41.492 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:41:41.494 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:41:41.494 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:41:41.494 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:41:41.495 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:41:41.495 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:41:41.496 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:41:41.497 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:46:22.918 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:46:22.919 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:46:22.921 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:46:22.922 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:46:22.922 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:46:22.924 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:46:22.925 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:46:22.925 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:46:22.926 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:50:19.728 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:50:19.742 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:50:19.754 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:50:22.945 DEBUG --- [nio-8081-exec-2] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 01:50:22.946 DEBUG --- [nio-8081-exec-2] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 01:50:22.948 DEBUG --- [nio-8081-exec-2] c.g.s.r.S.selectList                     : <==      Total: 1
+2024-12-20 01:50:26.760 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:50:26.761 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:50:26.762 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:50:26.763 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:50:26.764 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:50:26.766 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:50:26.767 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:50:26.767 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:50:26.768 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:51:52.050 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:51:52.051 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:51:52.052 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:51:52.052 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:51:52.052 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:51:52.053 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:51:52.054 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:51:52.054 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:51:52.055 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:52:04.808 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:52:04.809 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:52:04.810 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:52:06.379 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:52:06.379 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:52:06.380 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:52:06.380 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:52:06.381 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:52:06.382 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:52:06.383 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:52:06.383 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:52:06.384 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:52:37.382 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:52:37.383 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:52:37.384 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:52:37.385 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:52:37.386 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:52:37.386 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:52:37.387 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:52:37.387 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:52:37.388 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:52:55.791 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:52:55.792 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:52:55.794 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:52:57.360 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:52:57.361 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:52:57.363 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:52:57.363 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:52:57.364 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:52:57.365 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:52:57.365 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:52:57.365 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:52:57.366 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:54:39.829 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:54:39.841 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:54:39.850 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:54:42.037 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:54:42.038 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:54:42.039 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:54:42.040 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:54:42.041 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:54:42.044 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:54:42.045 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:54:42.045 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:54:42.046 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:54:43.498 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price ) VALUES ( ?, ?, ? )
+2024-12-20 01:54:43.499 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double)
+2024-12-20 01:57:40.078 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:57:40.079 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:57:40.080 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:57:40.080 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:57:40.081 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:57:40.083 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:57:40.084 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:57:40.084 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:57:40.085 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:57:52.744 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:57:52.745 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:57:52.746 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:57:58.492 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 01:57:58.493 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 01:57:58.495 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 01:58:00.267 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:58:00.268 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:58:00.269 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:58:00.270 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:58:00.270 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:58:00.271 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:58:00.272 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:58:00.272 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:58:00.273 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:58:18.461 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:58:18.462 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:58:18.463 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:58:18.464 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:58:18.464 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:58:18.465 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:58:18.466 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:58:18.466 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:58:18.467 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:59:01.257 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 01:59:01.258 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 01:59:01.259 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 01:59:01.260 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:59:01.260 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 01:59:01.261 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 01:59:01.261 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 01:59:01.261 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 01:59:01.261 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 01:59:02.546 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price ) VALUES ( ?, ?, ? )
+2024-12-20 01:59:02.546 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double)
+2024-12-20 02:02:29.023 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:02:29.024 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:02:29.025 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:02:29.026 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:02:29.026 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:02:29.029 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:02:29.029 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:02:29.029 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:02:29.030 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:02:35.493 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:02:35.494 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:02:35.495 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:02:35.496 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:02:35.497 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:02:35.499 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:02:35.500 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:02:35.500 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:02:35.502 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:02:37.018 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price ) VALUES ( ?, ?, ? )
+2024-12-20 02:02:37.019 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double)
+2024-12-20 02:02:41.372 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:02:41.373 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:02:41.374 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:06:39.138 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:06:39.150 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:06:39.160 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:06:41.300 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:06:41.301 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:06:41.302 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:06:41.303 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:06:41.304 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:06:41.306 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:06:41.306 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:06:41.306 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:06:41.307 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:06:42.689 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price ) VALUES ( ?, ?, ? )
+2024-12-20 02:06:42.690 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double)
+2024-12-20 02:11:03.029 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:11:03.029 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:11:03.030 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:11:03.031 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:11:03.031 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:11:03.033 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:11:03.033 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:11:03.034 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:11:03.035 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:11:37.684 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:11:37.684 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:11:37.688 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:11:37.689 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:11:37.689 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:11:37.691 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:11:37.691 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:11:37.691 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:11:37.692 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:11:49.062 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:11:49.063 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:11:49.064 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:11:50.377 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:11:50.378 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:11:50.379 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:11:50.380 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:11:50.380 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:11:50.382 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:11:50.382 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:11:50.383 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:11:50.383 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:11:51.723 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price, status ) VALUES ( ?, ?, ?, ? )
+2024-12-20 02:11:51.724 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:11:51.728 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:12:52.783 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:12:52.784 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:12:52.785 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:12:57.068 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:12:57.069 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:12:57.071 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:12:59.047 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:12:59.048 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:12:59.049 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:12:59.050 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:12:59.050 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:12:59.052 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:12:59.052 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:12:59.053 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:12:59.054 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:13:00.723 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price, status ) VALUES ( ?, ?, ?, ? )
+2024-12-20 02:13:00.723 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:13:00.727 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:17:37.588 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:17:37.588 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:17:37.590 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:17:37.591 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:17:37.591 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:17:37.593 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:17:37.594 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:17:37.594 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:17:37.595 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:17:42.338 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:17:42.339 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:17:42.341 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:17:42.342 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:17:42.342 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:17:42.344 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:17:42.345 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:17:42.346 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:17:42.347 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:19:45.126 DEBUG --- [nio-8081-exec-8] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:19:45.127 DEBUG --- [nio-8081-exec-8] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:19:45.128 DEBUG --- [nio-8081-exec-8] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:19:46.675 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:19:46.676 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:19:46.678 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:19:46.678 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:19:46.679 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:19:46.680 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:19:46.680 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:19:46.681 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:19:46.682 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:19:48.579 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price, status ) VALUES ( ?, ?, ?, ? )
+2024-12-20 02:19:48.580 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:20:40.558 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:20:40.559 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:20:40.560 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:20:42.118 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:20:42.118 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:20:42.120 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:20:42.120 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:20:42.120 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:20:42.121 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:20:42.121 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:20:42.121 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:20:42.122 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:20:44.000 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( card_name, duration, price, status ) VALUES ( ?, ?, ?, ? )
+2024-12-20 02:20:44.001 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:20:44.004 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:22:01.115 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:22:01.116 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:22:01.117 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:22:01.117 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:22:01.118 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:22:01.119 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:22:01.119 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:22:01.119 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:22:01.120 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:22:13.198 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:22:13.198 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:22:13.199 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:22:14.390 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:22:14.391 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:22:14.392 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:22:14.393 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:22:14.394 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:22:14.395 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:22:14.395 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:22:14.395 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:22:14.397 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:22:15.729 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 02:22:15.730 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:22:15.734 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:22:45.716 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:22:45.716 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:22:45.717 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:22:45.718 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:22:45.718 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:22:45.719 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:22:45.719 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:22:45.719 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:22:45.721 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:22:59.974 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:22:59.975 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:22:59.976 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:23:04.299 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:23:04.299 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:23:04.301 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:23:05.628 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:23:05.629 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:23:05.629 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:23:05.630 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:23:05.630 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:23:05.631 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:23:05.631 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:23:05.631 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:23:05.632 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:23:57.527 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:23:57.528 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:23:57.528 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:23:57.529 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:23:57.529 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:23:57.530 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:23:57.530 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:23:57.530 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:23:57.531 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:24:18.124 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:24:18.125 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:24:18.126 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:24:19.016 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:24:19.017 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:24:19.018 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:24:19.018 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:24:19.019 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:24:19.019 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:24:19.019 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:24:19.019 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:24:19.020 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:25:01.759 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:25:01.760 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:25:01.761 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:25:01.762 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:25:01.762 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:25:01.763 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:25:01.763 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:25:01.764 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:25:01.765 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:25:14.949 DEBUG --- [nio-8081-exec-7] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:25:14.949 DEBUG --- [nio-8081-exec-7] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:25:14.950 DEBUG --- [nio-8081-exec-7] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:25:16.410 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:25:16.410 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:25:16.411 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:25:16.412 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:25:16.412 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:25:16.413 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:25:16.413 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:25:16.414 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:25:16.415 DEBUG --- [nio-8081-exec-8] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:26:48.022 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:26:48.023 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:26:48.024 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:26:48.024 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:26:48.025 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:26:48.026 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:26:48.026 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:26:48.026 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:26:48.027 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:27:02.021 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:27:02.022 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:27:02.023 DEBUG --- [nio-8081-exec-1] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:27:04.477 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:27:04.477 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:27:04.479 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:27:04.479 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:27:04.480 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:27:04.481 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:27:04.482 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:27:04.482 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:27:04.484 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:27:05.621 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 02:27:05.622 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:27:05.624 DEBUG --- [nio-8081-exec-3] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:27:13.746 DEBUG --- [nio-8081-exec-4] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 02:27:13.747 DEBUG --- [nio-8081-exec-4] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 02:27:13.749 DEBUG --- [nio-8081-exec-4] c.g.s.r.S.selectList                     : <==      Total: 3
+2024-12-20 02:27:19.357 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:27:19.358 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:27:19.361 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:27:31.676 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:27:31.677 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:27:31.678 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:27:31.679 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:27:31.679 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:27:31.680 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:27:31.680 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:27:31.681 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:27:31.682 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:27:33.179 DEBUG --- [nio-8081-exec-7] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 02:27:33.180 DEBUG --- [nio-8081-exec-7] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:27:33.182 DEBUG --- [nio-8081-exec-7] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:29:37.013 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:29:37.013 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:29:37.014 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:29:37.014 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:29:37.015 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:29:37.016 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:29:37.016 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:29:37.016 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:29:37.017 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:29:53.349 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:29:53.350 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:29:53.351 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:29:54.596 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:29:54.597 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:29:54.598 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:29:54.598 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:29:54.599 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:29:54.599 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:29:54.600 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:29:54.600 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:29:54.601 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:29:56.009 DEBUG --- [nio-8081-exec-2] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 02:29:56.010 DEBUG --- [nio-8081-exec-2] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:29:56.013 DEBUG --- [nio-8081-exec-2] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:30:04.005 DEBUG --- [nio-8081-exec-3] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 02:30:04.006 DEBUG --- [nio-8081-exec-3] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 02:30:04.008 DEBUG --- [nio-8081-exec-3] c.g.s.r.S.selectList                     : <==      Total: 5
+2024-12-20 02:30:08.792 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:30:08.793 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:30:08.794 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:30:10.620 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 02:30:10.621 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 02:30:10.623 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 02:31:18.179 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 02:31:18.180 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 02:31:18.181 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 02:31:25.863 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:31:25.864 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:31:25.865 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:32:33.418 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:32:33.419 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:32:33.420 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:32:39.970 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:32:39.971 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:32:39.972 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:34:02.592 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:34:02.593 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:34:02.594 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:34:09.499 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:34:09.500 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:34:09.501 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:34:11.009 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:34:11.010 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:34:11.011 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:34:52.965 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:34:52.965 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:34:52.966 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:34:54.343 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:34:54.344 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:34:54.344 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:36:24.311 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:36:24.311 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:36:24.314 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:36:25.800 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:36:25.800 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:36:25.802 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:36:26.667 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 02:36:26.668 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 02:36:26.671 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 02:39:24.037 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:39:24.038 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:39:24.039 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:39:25.257 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:39:25.258 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:39:25.259 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:39:26.375 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 02:39:26.376 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 02:39:26.377 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 02:39:27.120 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-20 02:39:27.120 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 02:39:27.124 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-20 02:39:33.248 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 02:39:33.249 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 02:39:33.251 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 02:39:33.252 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:39:33.252 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 02:39:33.253 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-20 02:39:33.254 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 02:39:33.254 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 02:39:33.255 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-20 02:39:35.202 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 02:39:35.203 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 02:39:35.206 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 02:39:36.876 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 02:39:36.876 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 02:39:36.878 DEBUG --- [nio-8081-exec-1] c.g.s.r.S.selectList                     : <==      Total: 6
+2024-12-20 02:40:30.831 DEBUG --- [nio-8081-exec-2] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 02:40:30.832 DEBUG --- [nio-8081-exec-2] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 02:40:30.834 DEBUG --- [nio-8081-exec-2] c.g.s.r.S.selectList                     : <==      Total: 6
+2024-12-20 02:48:14.433 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 02:48:14.433 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 02:48:14.434 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-20 02:55:54.285 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:55:54.286 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:55:54.287 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 02:56:30.735 DEBUG --- [nio-8081-exec-7] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 02:56:30.736 DEBUG --- [nio-8081-exec-7] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 02:56:30.737 DEBUG --- [nio-8081-exec-7] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:13:25.047 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:13:25.047 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:13:25.050 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:13:59.082 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:13:59.097 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:13:59.107 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:14:46.377 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:14:46.378 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:14:46.379 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:14:53.081 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:14:53.082 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:14:53.086 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:15:33.239 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:15:33.239 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:15:33.241 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:15:41.115 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:15:41.116 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:15:41.118 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:16:13.550 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:16:13.551 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:16:13.552 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:16:29.745 DEBUG --- [nio-8081-exec-8] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:16:29.747 DEBUG --- [nio-8081-exec-8] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 03:16:29.750 DEBUG --- [nio-8081-exec-8] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:16:34.601 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:16:34.602 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:16:34.603 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:16:36.812 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 03:16:36.813 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:16:36.817 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 03:16:39.882 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-20 03:16:39.883 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:16:39.885 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-20 03:16:49.304 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 03:16:49.305 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 03:16:49.307 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 03:16:49.309 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:16:49.309 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 03:16:49.310 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 4
+2024-12-20 03:16:49.311 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:16:49.311 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 03:16:49.312 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 3
+2024-12-20 03:16:55.789 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 03:16:55.790 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 次卡(String), 两次(String), 10.0(Double), 未使用(String)
+2024-12-20 03:16:55.793 DEBUG --- [io-8081-exec-10] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 03:16:58.226 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 03:16:58.226 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 03:16:58.229 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : <==      Total: 7
+2024-12-20 03:23:04.460 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:23:04.461 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 03:23:04.463 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:23:05.990 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 03:23:05.991 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 03:23:05.993 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 03:23:05.994 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:23:05.995 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 03:23:05.996 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 4
+2024-12-20 03:23:05.996 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:23:05.996 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 03:23:05.997 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 3
+2024-12-20 03:24:37.924 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:24:37.925 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:24:37.926 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:25:10.882 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 03:25:10.884 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:25:10.886 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 03:28:33.122 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:28:33.122 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 03:28:33.123 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:28:34.504 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 03:28:34.505 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 03:28:34.506 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 03:28:34.507 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:28:34.507 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 03:28:34.510 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 4
+2024-12-20 03:28:34.510 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:28:34.511 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 03:28:34.511 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 3
+2024-12-20 03:40:03.236 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:40:03.237 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:40:03.238 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:42:07.513 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:42:07.514 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:42:07.516 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:43:19.489 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:43:19.490 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 03:43:19.491 DEBUG --- [nio-8081-exec-3] c.g.s.r.UserRepository.selectList        : <==      Total: 0
+2024-12-20 03:43:19.493 DEBUG --- [nio-8081-exec-3] c.g.s.repository.UserRepository.insert   : ==>  Preparing: INSERT INTO user ( id, username, password, nickname, phone, email, birthdate, address ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2024-12-20 03:43:19.494 DEBUG --- [nio-8081-exec-3] c.g.s.repository.UserRepository.insert   : ==> Parameters: 0(Long), cx(String), 4297f44b13955235245b2497399d7a93(String), 陈轩(String), 13380056804(String), 3161968887@qq.com(String), 2024-12-20 08:00:00.0(Timestamp), 北京市-北京市-东城区(String)
+2024-12-20 03:43:19.500 DEBUG --- [nio-8081-exec-3] c.g.s.repository.UserRepository.insert   : <==    Updates: 1
+2024-12-20 03:43:29.159 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:43:29.161 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 03:43:29.162 DEBUG --- [nio-8081-exec-9] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:43:44.078 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 03:43:44.080 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 03:43:44.083 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 03:43:44.084 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:43:44.084 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 03:43:44.087 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 4
+2024-12-20 03:43:44.087 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:43:44.088 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 03:43:44.088 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 3
+2024-12-20 03:43:51.722 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:43:51.723 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:43:51.727 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:43:53.464 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 03:43:53.465 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:43:53.468 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 03:43:56.439 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-20 03:43:56.440 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:43:56.443 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-20 03:44:09.161 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 03:44:09.162 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 03:44:09.166 DEBUG --- [nio-8081-exec-8] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 03:44:16.220 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 03:44:16.221 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==> Parameters: cx(String)
+2024-12-20 03:44:16.223 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : <==      Total: 8
+2024-12-20 03:45:46.483 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:45:46.485 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:45:46.487 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:46:57.113 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:46:57.114 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-20 03:46:57.115 DEBUG --- [io-8081-exec-10] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:47:07.192 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:47:07.193 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx1(String)
+2024-12-20 03:47:07.194 DEBUG --- [nio-8081-exec-4] c.g.s.r.UserRepository.selectList        : <==      Total: 0
+2024-12-20 03:47:07.195 DEBUG --- [nio-8081-exec-4] c.g.s.repository.UserRepository.insert   : ==>  Preparing: INSERT INTO user ( id, username, password, nickname, phone, email, birthdate, address ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2024-12-20 03:47:07.196 DEBUG --- [nio-8081-exec-4] c.g.s.repository.UserRepository.insert   : ==> Parameters: 0(Long), cx1(String), 4297f44b13955235245b2497399d7a93(String), 陈轩(String), 13380056804(String), 3161968887@qq.com(String), 2024-12-20 08:00:00.0(Timestamp), 北京市-北京市-东城区(String)
+2024-12-20 03:47:07.199 DEBUG --- [nio-8081-exec-4] c.g.s.repository.UserRepository.insert   : <==    Updates: 1
+2024-12-20 03:47:15.309 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-20 03:47:15.310 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx1(String)
+2024-12-20 03:47:15.312 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-20 03:47:20.399 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-20 03:47:20.400 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-20 03:47:20.401 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : <==      Total: 6
+2024-12-20 03:47:29.025 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-20 03:47:29.026 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-20 03:47:29.027 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-20 03:47:29.027 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:47:29.028 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-20 03:47:29.029 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 4
+2024-12-20 03:47:29.029 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-20 03:47:29.029 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-20 03:47:29.030 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 3
+2024-12-20 03:47:33.416 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-20 03:47:33.417 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:47:33.419 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-20 03:47:36.758 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-20 03:47:36.759 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-20 03:47:36.761 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-20 03:47:52.094 DEBUG --- [nio-8081-exec-9] c.g.s.r.StudyCardOrderRepository.insert  : ==>  Preparing: INSERT INTO study_card_order ( user_name, card_name, duration, price, status ) VALUES ( ?, ?, ?, ?, ? )
+2024-12-20 03:47:52.095 DEBUG --- [nio-8081-exec-9] c.g.s.r.StudyCardOrderRepository.insert  : ==> Parameters: cx1(String), 时长卡(String), 2小时(String), 10.0(Double), 未使用(String)
+2024-12-20 03:47:52.097 DEBUG --- [nio-8081-exec-9] c.g.s.r.StudyCardOrderRepository.insert  : <==    Updates: 1
+2024-12-20 03:47:55.061 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==>  Preparing: SELECT id,user_name,card_name,duration,price,purchase_time,status FROM study_card_order WHERE (user_name = ?)
+2024-12-20 03:47:55.062 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : ==> Parameters: cx1(String)
+2024-12-20 03:47:55.065 DEBUG --- [nio-8081-exec-5] c.g.s.r.S.selectList                     : <==      Total: 1

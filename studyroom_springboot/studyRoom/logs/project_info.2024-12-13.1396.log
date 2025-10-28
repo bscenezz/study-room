@@ -1,0 +1,13 @@
+2024-12-13 11:28:01.604 INFO  --- [Container#3-683] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1936c9bb: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:28:01.611 INFO  --- [Container#3-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:01.651 INFO  --- [Container#3-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:02.342 INFO  --- [Container#8-683] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@14f83e87: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:28:02.342 INFO  --- [Container#8-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:02.348 INFO  --- [Container#8-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:02.405 INFO  --- [Container#5-683] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7daf64d0: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:28:02.405 INFO  --- [Container#5-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:02.437 INFO  --- [Container#5-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:02.483 INFO  --- [Container#0-683] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2c92b6e8: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:28:02.483 INFO  --- [Container#0-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:28:02.515 INFO  --- [Container#1-683] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@6efb1681: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:28:02.515 INFO  --- [Container#0-684] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

@@ -1,0 +1,15 @@
+2024-12-18 23:21:08.911 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-12-18 23:21:08.955 INFO  --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-18 23:21:08.957 INFO  --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-12-18 23:21:08.962 INFO  --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-12-18 23:21:08.974 INFO  --- [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2024-12-18 23:21:08.985 INFO  --- [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2024-12-18 23:21:32.475 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Starting ShoppingApplication using Java 17.0.4.1 with PID 23080 (D:\temp-object\weixinDemo\studyroom_springboot\studyRoom\target\classes started by 陈轩 in D:\temp-object\weixinDemo\studyroom_springboot\studyRoom)
+2024-12-18 23:21:32.477 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : The following 1 profile is active: "prod"
+2024-12-18 23:21:33.184 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-18 23:21:33.185 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-18 23:21:33.202 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 JPA repository interfaces.
+2024-12-18 23:21:33.214 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-18 23:21:33.214 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.

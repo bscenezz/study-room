@@ -1,0 +1,16 @@
+2024-07-01 01:28:07.878 INFO  --- [tContainer#1-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:07.884 INFO  --- [tContainer#7-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:07.884 INFO  --- [tContainer#1-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:07.885 INFO  --- [tContainer#2-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:07.885 INFO  --- [tContainer#5-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:07.886 INFO  --- [tContainer#7-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.016 INFO  --- [tContainer#6-94] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@507c899b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:28:08.016 INFO  --- [tContainer#9-94] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7a0f2c70: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:28:08.016 INFO  --- [tContainer#0-94] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@14c7810d: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:28:08.016 INFO  --- [tContainer#6-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.017 INFO  --- [tContainer#0-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.018 INFO  --- [tContainer#9-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.018 INFO  --- [tContainer#0-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.019 INFO  --- [tContainer#6-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.019 INFO  --- [tContainer#9-95] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:28:08.280 INFO  --- [tContainer#3-94] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3580a79f: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0

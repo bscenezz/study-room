@@ -1,0 +1,14 @@
+2024-12-18 19:29:54.093 INFO  --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-12-18 19:29:54.118 INFO  --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-12-18 19:29:55.653 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-12-18 19:29:56.223 INFO  --- [           main] c.g.studyRoom.ShoppingApplicationTests   : Started ShoppingApplicationTests in 6.396 seconds (process running for 7.866)
+2024-12-18 19:29:56.655 INFO  --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-18 19:29:56.659 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-12-18 19:29:56.665 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-12-18 19:41:59.858 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Starting ShoppingApplication using Java 17.0.4.1 with PID 37464 (D:\temp-object\weixinDemo\studyroom_springboot\studyRoom\target\classes started by 陈轩 in D:\temp-object\weixinDemo\studyroom_springboot\studyRoom)
+2024-12-18 19:41:59.861 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : The following 1 profile is active: "prod"
+2024-12-18 19:42:00.718 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-18 19:42:00.719 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-12-18 19:42:00.740 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 JPA repository interfaces.
+2024-12-18 19:42:00.758 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-18 19:42:00.759 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.

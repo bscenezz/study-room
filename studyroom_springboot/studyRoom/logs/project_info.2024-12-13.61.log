@@ -1,0 +1,14 @@
+2024-12-13 10:28:16.296 INFO  --- [tContainer#9-20] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:16.328 INFO  --- [tContainer#6-20] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:21.877 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Starting ShoppingApplication using Java 17.0.6 with PID 15660 (E:\bishe\tour_springboot\Tours\target\classes started by GDSDXY in E:\bishe\tour_springboot\Tours)
+2024-12-13 10:28:21.879 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : The following 1 profile is active: "prod"
+2024-12-13 10:28:22.398 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-13 10:28:22.399 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-12-13 10:28:22.414 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2024-12-13 10:28:22.766 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2024-12-13 10:28:22.772 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-13 10:28:22.773 INFO  --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-12-13 10:28:22.773 INFO  --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/10.1.5]
+2024-12-13 10:28:22.846 INFO  --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-12-13 10:28:22.846 INFO  --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 938 ms
+2024-12-13 10:28:23.418 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]

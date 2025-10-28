@@ -1,0 +1,16 @@
+2024-07-01 02:17:08.774 INFO  --- [tContainer#5-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.803 INFO  --- [tContainer#6-79] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1e706f53: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:17:08.803 INFO  --- [tContainer#8-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.804 INFO  --- [tContainer#5-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.818 INFO  --- [tContainer#6-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.819 INFO  --- [tContainer#1-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.820 INFO  --- [tContainer#4-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.820 INFO  --- [tContainer#7-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.821 INFO  --- [tContainer#6-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:08.821 INFO  --- [tContainer#8-80] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:13.458 INFO  --- [tContainer#9-80] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2f51ba6b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:17:13.459 INFO  --- [tContainer#9-81] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:13.489 INFO  --- [tContainer#9-81] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:13.696 INFO  --- [tContainer#3-80] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@e379db1: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:17:13.696 INFO  --- [tContainer#3-81] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:17:13.728 INFO  --- [tContainer#3-81] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

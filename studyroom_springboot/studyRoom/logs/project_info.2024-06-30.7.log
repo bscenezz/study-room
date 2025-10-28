@@ -1,0 +1,16 @@
+2024-06-30 23:46:46.624 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-06-30 23:46:52.393 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Starting ShoppingApplication using Java 17.0.4.1 with PID 36084 (D:\temp-object\springBootclassdata\Shopping\target\classes started by 陈轩 in D:\temp-object\springBootclassdata\Shopping)
+2024-06-30 23:46:52.395 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : The following 1 profile is active: "prod"
+2024-06-30 23:46:53.067 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-06-30 23:46:53.070 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-06-30 23:46:53.091 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2024-06-30 23:46:53.506 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2024-06-30 23:46:53.513 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Initializing ProtocolHandler ["http-nio-8081"]
+2024-06-30 23:46:53.514 INFO  --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-06-30 23:46:53.515 INFO  --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/10.1.5]
+2024-06-30 23:46:53.651 INFO  --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-06-30 23:46:53.652 INFO  --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1224 ms
+2024-06-30 23:46:54.418 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-06-30 23:46:54.604 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Starting ProtocolHandler ["http-nio-8081"]
+2024-06-30 23:46:54.627 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2024-06-30 23:46:54.635 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Started ShoppingApplication in 2.682 seconds (process running for 3.431)

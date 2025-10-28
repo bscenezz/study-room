@@ -1,0 +1,1 @@
+<view class="container data-v-6d8c2045"><view wx:if="{{a}}" class="data-v-6d8c2045"><text class="data-v-6d8c2045">正在扫描Wi-Fi...</text></view><view wx:else class="data-v-6d8c2045"><view wx:for="{{b}}" wx:for-item="wifi" wx:key="b" class="wifi-item data-v-6d8c2045" bindtap="{{wifi.c}}"><text class="data-v-6d8c2045">{{wifi.a}}</text></view></view></view>

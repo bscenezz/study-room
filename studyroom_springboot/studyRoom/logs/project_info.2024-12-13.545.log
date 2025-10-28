@@ -1,0 +1,14 @@
+2024-12-13 10:50:24.524 INFO  --- [Container#1-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.554 INFO  --- [Container#7-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.570 INFO  --- [Container#8-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.570 INFO  --- [Container#2-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.571 INFO  --- [Container#1-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.744 INFO  --- [Container#4-245] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@e2afbde: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:50:24.749 INFO  --- [Container#4-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.749 INFO  --- [Container#4-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.759 INFO  --- [Container#6-245] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7f2a6b54: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:50:24.774 INFO  --- [Container#6-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:24.775 INFO  --- [Container#6-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:25.165 INFO  --- [Container#5-245] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4140bd49: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:50:25.165 INFO  --- [Container#5-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:50:25.166 INFO  --- [Container#5-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

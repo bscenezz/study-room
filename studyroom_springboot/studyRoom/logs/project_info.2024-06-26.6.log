@@ -1,0 +1,18 @@
+2024-06-26 15:20:05.823 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2024-06-26 15:20:05.834 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Initializing ProtocolHandler ["http-nio-8081"]
+2024-06-26 15:20:05.835 INFO  --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-06-26 15:20:05.835 INFO  --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/10.1.5]
+2024-06-26 15:20:05.911 INFO  --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-06-26 15:20:05.913 INFO  --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 986 ms
+2024-06-26 15:20:06.496 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-06-26 15:20:06.661 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Starting ProtocolHandler ["http-nio-8081"]
+2024-06-26 15:20:06.674 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2024-06-26 15:20:06.682 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Started ShoppingApplication in 2.217 seconds (process running for 2.711)
+2024-06-26 15:20:11.038 INFO  --- [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-06-26 15:20:11.038 INFO  --- [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-06-26 15:20:11.039 INFO  --- [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2024-06-26 15:32:05.140 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Starting ShoppingApplication using Java 17.0.6 with PID 14128 (I:\陈轩期末作业\springboot\Shopping\target\classes started by GDSDXY in I:\陈轩期末作业\springboot\Shopping)
+2024-06-26 15:32:05.141 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : The following 1 profile is active: "prod"
+2024-06-26 15:32:05.643 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-06-26 15:32:05.645 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-06-26 15:32:05.661 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.

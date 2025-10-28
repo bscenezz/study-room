@@ -1,0 +1,17 @@
+2024-06-29 13:30:08.504 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2024-06-29 13:30:08.606 INFO  --- [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-06-29 13:30:08.965 INFO  --- [nio-8081-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@c00b56d
+2024-06-29 13:30:08.967 INFO  --- [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-06-29 18:31:09.445 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-06-29 18:31:09.445 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-06-29 18:31:12.143 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Starting ShoppingApplication using Java 17.0.4.1 with PID 37452 (D:\temp-object\springBootclassdata\Shopping\target\classes started by 陈轩 in D:\temp-object\springBootclassdata\Shopping)
+2024-06-29 18:31:12.143 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : The following 1 profile is active: "prod"
+2024-06-29 18:31:12.862 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-06-29 18:31:12.865 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-06-29 18:31:12.891 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2024-06-29 18:31:13.392 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2024-06-29 18:31:13.402 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Initializing ProtocolHandler ["http-nio-8081"]
+2024-06-29 18:31:13.402 INFO  --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-06-29 18:31:13.403 INFO  --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/10.1.5]
+2024-06-29 18:31:13.538 INFO  --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-06-29 18:31:13.538 INFO  --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1358 ms

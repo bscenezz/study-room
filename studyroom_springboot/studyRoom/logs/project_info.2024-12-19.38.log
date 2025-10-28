@@ -1,0 +1,13 @@
+2024-12-19 00:46:04.745 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-12-19 00:46:05.121 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Starting ProtocolHandler ["http-nio-8081"]
+2024-12-19 00:46:05.149 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2024-12-19 00:46:05.156 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Started ShoppingApplication in 4.107 seconds (process running for 5.085)
+2024-12-19 00:46:12.509 INFO  --- [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-19 00:46:12.510 INFO  --- [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-12-19 00:46:12.512 INFO  --- [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2024-12-19 00:47:00.569 INFO  --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-19 00:47:00.571 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-12-19 00:47:00.577 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-12-19 00:47:06.982 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Starting ShoppingApplication using Java 17.0.4.1 with PID 35932 (D:\temp-object\weixinDemo\studyroom_springboot\studyRoom\target\classes started by 陈轩 in D:\temp-object\weixinDemo\studyroom_springboot\studyRoom)
+2024-12-19 00:47:06.984 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : The following 1 profile is active: "prod"
+2024-12-19 00:47:07.703 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode

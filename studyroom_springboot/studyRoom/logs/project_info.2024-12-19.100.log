@@ -1,0 +1,7 @@
+2024-12-19 18:53:39.986 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-12-19 18:53:40.356 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Starting ProtocolHandler ["http-nio-8081"]
+2024-12-19 18:53:40.383 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2024-12-19 18:53:40.391 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Started ShoppingApplication in 4.686 seconds (process running for 5.763)
+2024-12-19 18:53:40.547 INFO  --- [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-19 18:53:40.548 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-12-19 18:53:40.549 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

@@ -1,0 +1,13 @@
+2024-12-19 18:38:58.883 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2024-12-19 18:38:59.294 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Starting ProtocolHandler ["http-nio-8081"]
+2024-12-19 18:38:59.325 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2024-12-19 18:38:59.335 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Started ShoppingApplication in 4.985 seconds (process running for 6.13)
+2024-12-19 18:38:59.380 INFO  --- [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-19 18:38:59.381 INFO  --- [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-12-19 18:38:59.383 INFO  --- [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2024-12-19 18:53:26.291 INFO  --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-19 18:53:26.293 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-12-19 18:53:26.298 INFO  --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-12-19 18:53:36.375 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : Starting ShoppingApplication using Java 17.0.4.1 with PID 15376 (D:\temp-object\weixinDemo\studyroom_springboot\studyRoom\target\classes started by 陈轩 in D:\temp-object\weixinDemo\studyroom_springboot\studyRoom)
+2024-12-19 18:53:36.377 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication  : The following 1 profile is active: "prod"
+2024-12-19 18:53:37.206 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode

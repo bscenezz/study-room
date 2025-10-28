@@ -1,0 +1,660 @@
+2024-12-19 00:03:40.604 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:03:40.627 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:03:40.643 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:08:39.878 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id,seats FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:08:39.899 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:08:48.658 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id,seats FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:08:48.659 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:09:32.466 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:09:32.481 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:09:32.496 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:11:40.702 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:11:40.718 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:11:40.734 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:21:54.488 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:21:54.502 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:21:54.512 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:22:13.198 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:22:13.216 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:22:13.227 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:23:39.616 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:23:39.634 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:23:39.649 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:30:14.209 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:30:14.226 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:30:14.237 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:31:25.998 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:31:26.013 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:31:26.023 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:31:35.372 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:31:35.373 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:31:35.375 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:42:08.226 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:42:08.240 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:42:08.254 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:46:12.659 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:46:12.673 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:46:12.686 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:47:11.288 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:47:11.300 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:47:11.312 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:49:34.874 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 00:49:34.889 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 00:49:34.899 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 00:51:50.814 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 00:51:50.815 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 00:51:50.816 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 00:57:34.856 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-19 00:57:34.857 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-19 00:57:34.862 DEBUG --- [nio-8081-exec-5] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-19 00:58:23.337 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-19 00:58:23.338 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-19 00:58:23.339 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-19 01:03:19.390 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 01:03:19.391 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 01:03:19.393 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:25:42.691 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:25:42.706 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:25:42.726 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:40:47.587 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:40:47.601 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:40:47.611 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:41:06.044 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:41:06.045 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:41:06.046 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:41:06.940 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT id,store_id,name,address,store_img,open_time,__close_time AS _CloseTime,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:41:06.941 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:43:51.098 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:43:51.119 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:43:51.131 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:43:52.896 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT id,store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:43:52.897 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:46:09.085 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:46:09.099 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:46:09.109 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:46:10.767 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT id,store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:46:10.768 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:47:10.751 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:47:10.766 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:47:10.778 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:47:12.386 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:47:12.388 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:48:18.728 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:48:18.742 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:48:18.754 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:48:20.491 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:48:20.492 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:48:20.494 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:49:53.371 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:49:53.372 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:49:53.374 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:50:00.061 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:50:00.062 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:50:00.063 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:50:01.227 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:50:01.227 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:50:01.229 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:52:30.003 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:52:30.004 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:52:30.005 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:52:36.250 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:52:36.251 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:52:36.253 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:52:37.298 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:52:37.299 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:52:37.301 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:54:18.658 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:54:18.659 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:54:18.660 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:54:25.423 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:54:25.424 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:54:25.425 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:54:26.880 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:54:26.881 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:54:26.883 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:54:49.203 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:54:49.205 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:54:49.206 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:54:53.206 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:54:53.207 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:54:53.208 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:54:56.028 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:54:56.029 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:54:56.031 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:56:59.037 DEBUG --- [nio-8081-exec-9] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:56:59.038 DEBUG --- [nio-8081-exec-9] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:56:59.039 DEBUG --- [nio-8081-exec-9] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 10:57:07.622 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 10:57:07.623 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 10:57:07.625 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 10:57:08.753 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 10:57:08.754 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 10:57:08.756 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:05:03.987 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:05:03.988 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:05:03.989 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:05:12.619 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:05:12.620 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:05:12.621 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 11:05:13.848 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:05:13.849 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:05:13.850 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:05:59.696 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:05:59.696 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:05:59.698 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:06:06.493 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:06:06.494 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:06:06.496 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 11:06:07.327 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:06:07.328 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:06:07.329 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:14:10.327 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:14:10.328 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:14:10.330 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:14:17.577 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:14:17.578 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:14:17.579 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 11:14:18.453 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:14:18.454 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:14:18.455 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:15:37.485 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:15:37.486 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:15:37.490 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:15:57.075 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:15:57.076 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:15:57.077 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:16:01.730 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:16:01.731 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:16:01.732 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:17:35.723 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:17:35.724 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:17:35.726 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:17:42.221 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:17:42.222 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:17:42.223 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 11:17:43.072 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:17:43.073 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:17:43.074 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:20:28.897 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:20:28.898 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:20:28.901 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:20:34.132 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:20:34.132 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:20:34.133 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 2
+2024-12-19 11:20:35.029 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:20:35.030 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:20:35.031 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:20:39.469 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:20:39.470 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 2(Long)
+2024-12-19 11:20:39.470 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 0
+2024-12-19 11:22:01.062 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:22:01.063 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:22:01.065 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:22:02.125 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:22:02.126 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:22:02.127 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:27:28.611 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:27:28.612 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:27:28.613 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:27:36.088 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:27:36.089 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:27:36.090 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:27:36.880 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:27:36.880 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:27:36.881 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:28:33.965 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:28:33.967 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 2(Long)
+2024-12-19 11:28:33.968 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : <==      Total: 0
+2024-12-19 11:28:35.391 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:28:35.391 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:28:35.393 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:29:53.382 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:29:53.383 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:29:53.384 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:30:09.040 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:30:09.041 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:30:09.042 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:34:03.399 DEBUG --- [nio-8081-exec-9] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:34:03.399 DEBUG --- [nio-8081-exec-9] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:34:03.401 DEBUG --- [nio-8081-exec-9] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:34:08.425 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:34:08.426 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:34:08.427 DEBUG --- [io-8081-exec-10] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:34:09.517 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:34:09.518 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:34:09.519 DEBUG --- [nio-8081-exec-1] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:34:11.448 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:34:11.449 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:34:11.451 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:34:30.868 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:34:30.869 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:34:30.869 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:34:31.769 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:34:31.769 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:34:31.771 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:34:32.743 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:34:32.744 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:34:32.747 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:36:51.759 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:36:51.759 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:36:51.762 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:36:52.754 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:36:52.755 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:36:52.756 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:36:53.849 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:36:53.850 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:36:53.852 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:38:58.085 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:38:58.086 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:38:58.087 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:39:04.611 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:39:04.612 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:39:04.614 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:39:06.824 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:39:06.824 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:39:06.825 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:39:07.940 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:39:07.941 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:39:07.942 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:40:58.503 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:40:58.504 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Long)
+2024-12-19 11:40:58.506 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 11:41:05.425 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:41:05.426 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:41:05.428 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:41:06.095 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:41:06.096 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:41:06.097 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:41:48.042 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:41:48.043 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:41:48.044 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:41:48.964 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:41:48.965 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:41:48.966 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:44:11.582 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:44:11.583 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:44:11.584 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:44:12.532 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:44:12.533 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:44:12.534 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:47:18.290 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:47:18.291 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:47:18.293 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:47:19.192 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:47:19.193 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Long)
+2024-12-19 11:47:19.194 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:50:18.434 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:50:18.449 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:50:18.459 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:50:19.300 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:50:19.301 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 11:50:19.303 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:53:33.191 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:53:33.192 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:53:33.196 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:53:34.358 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:53:34.359 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 11:53:34.360 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:57:00.909 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 11:57:00.910 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 11:57:00.913 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 11:57:01.763 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 11:57:01.764 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 11:57:01.765 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 11:57:55.809 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 11:57:55.809 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-19 11:57:55.812 DEBUG --- [nio-8081-exec-2] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 12:00:14.143 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:00:14.145 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:00:14.146 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:00:14.949 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:00:14.950 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:00:14.951 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:00:39.029 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:00:39.030 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:00:39.031 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:02:16.435 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:02:16.436 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:02:16.438 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:02:17.283 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:02:17.284 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:02:17.285 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:05:08.746 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:05:08.747 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:05:08.750 DEBUG --- [nio-8081-exec-3] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:05:09.522 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:05:09.523 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:05:09.524 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:05:47.491 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:05:47.492 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:05:47.493 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:05:48.288 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:05:48.290 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:05:48.292 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:05:49.171 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:05:49.172 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-19 12:05:49.174 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 12:10:00.222 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:10:00.237 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:10:00.249 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:10:01.501 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:10:01.502 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:10:01.506 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:10:02.322 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:10:02.323 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 1(Integer)
+2024-12-19 12:10:02.325 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 3
+2024-12-19 12:10:24.848 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:10:24.849 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:10:24.850 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:10:26.719 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:10:26.720 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:10:26.722 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:12:09.678 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:12:09.692 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:12:09.702 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:12:10.641 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:12:10.642 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:12:10.645 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:13:11.507 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:13:11.508 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:13:11.510 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:13:12.263 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:13:12.263 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:13:12.264 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:13:49.194 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:13:49.195 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:13:49.197 DEBUG --- [nio-8081-exec-9] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:13:50.008 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:13:50.009 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:13:50.010 DEBUG --- [io-8081-exec-10] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:15:35.584 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:15:35.585 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:15:35.587 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:15:36.628 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:15:36.629 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:15:36.630 DEBUG --- [nio-8081-exec-5] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:15:37.398 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:15:37.398 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:15:37.400 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 12:17:34.333 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:17:34.333 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:17:34.334 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:18:21.903 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:18:21.904 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:18:21.906 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 12:19:36.832 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:19:36.833 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:19:36.834 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:19:38.106 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:19:38.107 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 2(Integer)
+2024-12-19 12:19:38.109 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 0
+2024-12-19 12:19:40.582 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:19:40.583 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:19:40.584 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:19:41.595 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:19:41.596 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:19:41.598 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 12:20:15.627 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 12:20:15.628 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 12:20:15.630 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 12:20:22.077 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 12:20:22.078 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:20:22.079 DEBUG --- [nio-8081-exec-6] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 12:20:23.138 DEBUG --- [nio-8081-exec-7] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:20:23.139 DEBUG --- [nio-8081-exec-7] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:20:23.140 DEBUG --- [nio-8081-exec-7] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 12:20:35.879 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:20:35.881 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:20:35.882 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 12:22:48.807 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:22:48.808 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:22:48.809 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 12:25:40.969 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 12:25:40.970 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 12:25:40.972 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:29:31.946 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:29:31.960 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:29:31.971 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:29:33.168 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:29:33.169 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:29:33.172 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:29:35.256 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:29:35.257 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:29:35.259 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:33:49.367 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:33:49.368 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:33:49.369 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:34:00.792 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:34:00.793 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:34:00.795 DEBUG --- [nio-8081-exec-6] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:34:01.695 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:34:01.696 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:34:01.698 DEBUG --- [nio-8081-exec-7] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:34:02.759 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:34:02.760 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:34:02.761 DEBUG --- [nio-8081-exec-8] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:35:33.679 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:35:33.695 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:35:33.707 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:35:35.021 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:35:35.022 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:35:35.026 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:35:36.801 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:35:36.802 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:35:36.804 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:39:21.137 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:39:21.153 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:39:21.164 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:39:22.132 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:39:22.134 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:39:22.137 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:39:23.114 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:39:23.115 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:39:23.116 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:43:20.098 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:43:20.114 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:43:20.125 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:43:21.267 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:43:21.268 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:43:21.270 DEBUG --- [nio-8081-exec-2] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:43:23.331 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:43:23.332 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:43:23.333 DEBUG --- [nio-8081-exec-3] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:44:59.106 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:44:59.107 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:44:59.108 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:45:06.142 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:45:06.143 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:45:06.144 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:45:07.092 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:45:07.093 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:45:07.095 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:45:08.433 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:45:08.434 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:45:08.435 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:52:33.203 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:52:33.204 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:52:33.205 DEBUG --- [nio-8081-exec-1] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:52:44.255 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:52:44.256 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:52:44.258 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:52:45.596 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:52:45.597 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:52:45.598 DEBUG --- [nio-8081-exec-3] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:52:46.607 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:52:46.608 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:52:46.610 DEBUG --- [nio-8081-exec-4] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:53:27.083 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:53:27.084 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:53:27.085 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:53:37.475 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:53:37.475 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:53:37.476 DEBUG --- [nio-8081-exec-6] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 16:54:01.815 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 16:54:01.816 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 16:54:01.817 DEBUG --- [nio-8081-exec-7] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 16:54:02.741 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 16:54:02.742 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:54:02.743 DEBUG --- [nio-8081-exec-8] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 16:54:03.557 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 16:54:03.558 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 16:54:03.560 DEBUG --- [nio-8081-exec-9] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 17:28:14.820 DEBUG --- [nio-8081-exec-1] c.g.s.r.VCardsRepository.selectList      : ==>  Preparing: SELECT id,title,card_type_id,card_time,tip1,tip2,tip2_time,tip3,vip_price FROM v_cards
+2024-12-19 17:28:14.835 DEBUG --- [nio-8081-exec-1] c.g.s.r.VCardsRepository.selectList      : ==> Parameters: 
+2024-12-19 17:28:14.848 DEBUG --- [nio-8081-exec-1] c.g.s.r.VCardsRepository.selectList      : <==      Total: 2
+2024-12-19 17:29:03.489 DEBUG --- [nio-8081-exec-2] c.g.s.r.VCardsRepository.selectList      : ==>  Preparing: SELECT id,title,card_type_id,card_time,tip1,tip2,tip2_time,tip3,vip_price FROM v_cards
+2024-12-19 17:29:03.490 DEBUG --- [nio-8081-exec-2] c.g.s.r.VCardsRepository.selectList      : ==> Parameters: 
+2024-12-19 17:29:03.491 DEBUG --- [nio-8081-exec-2] c.g.s.r.VCardsRepository.selectList      : <==      Total: 2
+2024-12-19 17:29:12.476 DEBUG --- [nio-8081-exec-3] c.g.s.r.VCardsRepository.selectList      : ==>  Preparing: SELECT id,title,card_type_id,card_time,tip1,tip2,tip2_time,tip3,vip_price FROM v_cards
+2024-12-19 17:29:12.477 DEBUG --- [nio-8081-exec-3] c.g.s.r.VCardsRepository.selectList      : ==> Parameters: 
+2024-12-19 17:29:12.478 DEBUG --- [nio-8081-exec-3] c.g.s.r.VCardsRepository.selectList      : <==      Total: 2
+2024-12-19 18:13:52.321 DEBUG --- [nio-8081-exec-1] c.g.s.r.CardsRepository.selectList       : ==>  Preparing: SELECT id,card_type_id,card_time,tip1,tip2,tip2_time,tip3,vip_price,price FROM cards
+2024-12-19 18:13:52.334 DEBUG --- [nio-8081-exec-1] c.g.s.r.CardsRepository.selectList       : ==> Parameters: 
+2024-12-19 18:13:52.347 DEBUG --- [nio-8081-exec-1] c.g.s.r.CardsRepository.selectList       : <==      Total: 2
+2024-12-19 18:13:52.348 DEBUG --- [nio-8081-exec-1] c.g.s.r.CardTypesRepository.selectList   : ==>  Preparing: SELECT id,title FROM card_types
+2024-12-19 18:13:52.349 DEBUG --- [nio-8081-exec-1] c.g.s.r.CardTypesRepository.selectList   : ==> Parameters: 
+2024-12-19 18:13:52.351 DEBUG --- [nio-8081-exec-1] c.g.s.r.CardTypesRepository.selectList   : <==      Total: 2
+2024-12-19 18:38:59.470 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 18:38:59.484 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 18:38:59.495 DEBUG --- [nio-8081-exec-2] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 18:53:40.632 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 18:53:40.646 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 18:53:40.656 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 18:53:40.658 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:53:40.658 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 18:53:40.661 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 18:53:40.661 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:53:40.661 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 18:53:40.663 DEBUG --- [nio-8081-exec-1] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 0
+2024-12-19 18:56:55.048 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 18:56:55.049 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 18:56:55.050 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 18:56:55.051 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:56:55.051 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 18:56:55.052 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 18:56:55.052 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:56:55.052 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 18:56:55.053 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 0
+2024-12-19 18:56:59.359 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 18:56:59.360 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 18:56:59.362 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 18:56:59.362 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:56:59.362 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 18:56:59.363 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 18:56:59.364 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:56:59.365 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 18:56:59.365 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 0
+2024-12-19 18:57:50.535 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 18:57:50.536 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 18:57:50.537 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 18:57:50.537 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:57:50.538 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 18:57:50.539 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 18:57:50.539 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:57:50.539 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 18:57:50.540 DEBUG --- [nio-8081-exec-6] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 0
+2024-12-19 18:58:46.445 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 18:58:46.445 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 18:58:46.447 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 18:58:46.447 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:58:46.448 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 18:58:46.449 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 18:58:46.450 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 18:58:46.450 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 18:58:46.450 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 0
+2024-12-19 19:00:39.928 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:00:39.929 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:00:39.930 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:00:39.931 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:00:39.932 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:00:39.933 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:00:39.933 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:00:39.934 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:00:39.934 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 19:02:06.180 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 19:02:06.181 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 19:02:06.183 DEBUG --- [nio-8081-exec-1] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 19:09:28.142 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:09:28.143 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:09:28.144 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:09:28.145 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:09:28.145 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:09:28.146 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:09:28.146 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:09:28.147 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:09:28.149 DEBUG --- [nio-8081-exec-3] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 19:09:33.728 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:09:33.729 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:09:33.731 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:09:33.732 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:09:33.732 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:09:33.733 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:09:33.734 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:09:33.734 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:09:33.735 DEBUG --- [nio-8081-exec-4] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 19:09:57.636 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 19:09:57.637 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 19:09:57.637 DEBUG --- [nio-8081-exec-5] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 19:10:11.811 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==>  Preparing: SELECT id,username,password,nickname,phone,email,birthdate,address FROM user WHERE (username = ?)
+2024-12-19 19:10:11.812 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : ==> Parameters: cx(String)
+2024-12-19 19:10:11.816 DEBUG --- [nio-8081-exec-6] c.g.s.r.UserRepository.selectList        : <==      Total: 1
+2024-12-19 19:10:14.621 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:10:14.621 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:10:14.622 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:10:14.623 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:10:14.623 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:10:14.624 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:10:14.624 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:10:14.624 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:10:14.625 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 19:10:15.788 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 19:10:15.789 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 19:10:15.790 DEBUG --- [nio-8081-exec-8] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 19:20:31.191 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:20:31.192 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:20:31.193 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:20:31.194 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:20:31.194 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:20:31.194 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:20:31.195 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:20:31.195 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:20:31.196 DEBUG --- [io-8081-exec-10] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 19:28:03.788 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 19:28:03.789 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 19:28:03.792 DEBUG --- [nio-8081-exec-2] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 19:30:13.724 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==>  Preparing: SELECT store_id,name,address,store_img,open_time,close_time,description FROM v_store WHERE (store_id = ?)
+2024-12-19 19:30:13.725 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 19:30:13.727 DEBUG --- [nio-8081-exec-4] c.g.s.r.VStoreRepository.selectList      : <==      Total: 1
+2024-12-19 19:30:16.071 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==>  Preparing: SELECT id,name,seat_name,occupied,store_id FROM v_seats WHERE (store_id = ?)
+2024-12-19 19:30:16.072 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : ==> Parameters: 3(Integer)
+2024-12-19 19:30:16.074 DEBUG --- [nio-8081-exec-5] c.g.s.r.VSeatsRepository.selectList      : <==      Total: 1
+2024-12-19 19:37:03.091 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:37:03.092 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:37:03.093 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:37:03.094 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:37:03.095 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:37:03.097 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:37:03.097 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:37:03.097 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:37:03.098 DEBUG --- [nio-8081-exec-7] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 19:41:18.848 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 19:41:18.848 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 19:41:18.849 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 19:41:18.850 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:41:18.851 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 19:41:18.852 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 19:41:18.852 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 19:41:18.853 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 19:41:18.854 DEBUG --- [nio-8081-exec-9] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1
+2024-12-19 23:32:47.274 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==>  Preparing: SELECT id,name,address,start_time,store_img FROM stores
+2024-12-19 23:32:47.275 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : ==> Parameters: 
+2024-12-19 23:32:47.276 DEBUG --- [nio-8081-exec-4] c.g.s.r.StoreRepository.selectList       : <==      Total: 3
+2024-12-19 23:32:47.853 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==>  Preparing: SELECT * FROM Card_types
+2024-12-19 23:32:47.854 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : ==> Parameters: 
+2024-12-19 23:32:47.854 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectAllCardTypes             : <==      Total: 2
+2024-12-19 23:32:47.854 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 23:32:47.855 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 1(Integer)
+2024-12-19 23:32:47.856 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 2
+2024-12-19 23:32:47.856 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==>  Preparing: SELECT * FROM cards WHERE card_type_id = ?
+2024-12-19 23:32:47.856 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : ==> Parameters: 2(Integer)
+2024-12-19 23:32:47.857 DEBUG --- [nio-8081-exec-5] c.g.s.r.C.selectItemsByCardTypeId        : <==      Total: 1

@@ -1,0 +1,16 @@
+2024-12-13 10:29:15.641 INFO  --- [tContainer#8-11] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:15.665 INFO  --- [tContainer#3-11] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:15.687 INFO  --- [tContainer#8-11] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:15.687 INFO  --- [tContainer#3-11] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:20.482 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Starting ShoppingApplication using Java 17.0.6 with PID 14700 (E:\bishe\tour_springboot\Tours\target\classes started by GDSDXY in E:\bishe\tour_springboot\Tours)
+2024-12-13 10:29:20.488 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : The following 1 profile is active: "prod"
+2024-12-13 10:29:21.016 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-12-13 10:29:21.017 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-12-13 10:29:21.032 INFO  --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2024-12-13 10:29:21.397 INFO  --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2024-12-13 10:29:21.403 INFO  --- [           main] o.apache.coyote.http11.Http11NioProtocol : Initializing ProtocolHandler ["http-nio-8081"]
+2024-12-13 10:29:21.403 INFO  --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-12-13 10:29:21.403 INFO  --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/10.1.5]
+2024-12-13 10:29:21.477 INFO  --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-12-13 10:29:21.478 INFO  --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 963 ms
+2024-12-13 10:29:22.051 INFO  --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]

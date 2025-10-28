@@ -1,0 +1,16 @@
+2024-12-13 10:28:23.962 INFO  --- [           main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection refused: no further information
+2024-12-13 10:28:23.964 INFO  --- [ntContainer#8-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:23.966 INFO  --- [ntContainer#8-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:23.967 INFO  --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:23.969 INFO  --- [           main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection refused: no further information
+2024-12-13 10:28:23.971 INFO  --- [ntContainer#9-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:23.976 INFO  --- [ntContainer#9-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:23.985 INFO  --- [           main] cn.gdsdxy.studyRoom.ShoppingApplication   : Started ShoppingApplication in 2.557 seconds (process running for 3.375)
+2024-12-13 10:28:28.954 INFO  --- [ntContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4bab78ce: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:28:28.956 INFO  --- [ntContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:28.983 INFO  --- [ntContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:29.030 INFO  --- [ntContainer#2-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@32e7b78d: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:28:29.030 INFO  --- [ntContainer#3-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@22a63740: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:28:29.030 INFO  --- [ntContainer#1-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3e9b3b3c: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:28:29.031 INFO  --- [ntContainer#2-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:29.045 INFO  --- [ntContainer#4-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2ec92631: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0

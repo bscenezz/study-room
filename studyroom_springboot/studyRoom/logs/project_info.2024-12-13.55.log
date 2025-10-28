@@ -1,0 +1,14 @@
+2024-12-13 10:28:00.598 INFO  --- [tContainer#5-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.613 INFO  --- [tContainer#8-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.614 INFO  --- [tContainer#9-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.614 INFO  --- [tContainer#7-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.614 INFO  --- [tContainer#9-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.615 INFO  --- [tContainer#8-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.645 INFO  --- [tContainer#5-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:00.646 INFO  --- [tContainer#7-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:04.537 INFO  --- [tContainer#0-17] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1784fcfa: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:28:04.537 INFO  --- [tContainer#0-18] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:04.568 INFO  --- [tContainer#0-18] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:05.062 INFO  --- [tContainer#3-17] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@616fd629: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:28:05.063 INFO  --- [tContainer#3-18] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:28:05.064 INFO  --- [tContainer#3-18] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

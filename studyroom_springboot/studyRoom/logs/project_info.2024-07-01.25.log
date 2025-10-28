@@ -1,0 +1,18 @@
+2024-07-01 01:21:15.491 INFO  --- [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-07-01 01:21:15.497 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-07-01 01:21:15.498 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2024-07-01 01:21:16.628 INFO  --- [nio-8081-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-07-01 01:21:16.831 INFO  --- [nio-8081-exec-2] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a50de72
+2024-07-01 01:21:16.833 INFO  --- [nio-8081-exec-2] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-07-01 01:21:17.533 INFO  --- [tContainer#5-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@317e8105: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.533 INFO  --- [tContainer#5-15] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:21:17.535 INFO  --- [tContainer#5-15] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:21:17.564 INFO  --- [tContainer#1-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5764dd53: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#8-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3a6bfccd: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#4-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@660a4923: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#7-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@38d0a55: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#3-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@77af590b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#2-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@6580d9db: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#9-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@25cc47d6: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#0-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@38d74c64: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:21:17.564 INFO  --- [tContainer#6-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@6a36dd43: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0

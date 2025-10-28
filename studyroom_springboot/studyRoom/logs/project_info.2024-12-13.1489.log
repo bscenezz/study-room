@@ -1,0 +1,13 @@
+2024-12-13 11:32:08.235 INFO  --- [Container#3-731] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@56798f77: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:32:08.236 INFO  --- [Container#3-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:08.250 INFO  --- [Container#3-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.215 INFO  --- [Container#8-731] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@11906d43: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:32:09.216 INFO  --- [Container#8-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.222 INFO  --- [Container#8-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.403 INFO  --- [Container#1-731] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5df286ee: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:32:09.403 INFO  --- [Container#1-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.404 INFO  --- [Container#1-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.529 INFO  --- [Container#5-731] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1383a59a: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:32:09.529 INFO  --- [Container#5-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.561 INFO  --- [Container#5-732] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:32:09.592 INFO  --- [Container#0-731] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3b9e15bd: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0

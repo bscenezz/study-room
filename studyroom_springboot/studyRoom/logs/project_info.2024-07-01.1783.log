@@ -1,0 +1,12 @@
+2024-07-01 02:47:56.662 INFO  --- [Container#8-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@39e5353d: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.669 INFO  --- [Container#8-439] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:47:56.672 INFO  --- [Container#8-439] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:47:56.678 INFO  --- [Container#0-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5dbafe8: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.678 INFO  --- [Container#0-439] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:47:56.679 INFO  --- [Container#0-439] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:47:56.708 INFO  --- [Container#7-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3beff50b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.708 INFO  --- [Container#4-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@426d756f: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.708 INFO  --- [Container#5-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@55bbb3bf: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.708 INFO  --- [Container#9-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3b2e30b3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.708 INFO  --- [Container#1-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5bf8d5de: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:47:56.708 INFO  --- [Container#6-438] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2b7ab494: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0

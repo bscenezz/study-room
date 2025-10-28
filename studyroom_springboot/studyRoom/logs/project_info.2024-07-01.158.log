@@ -1,0 +1,16 @@
+2024-07-01 01:27:27.266 INFO  --- [tContainer#3-87] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:27.273 INFO  --- [tContainer#3-87] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:31.691 INFO  --- [tContainer#8-87] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@a6a0f47: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:27:31.692 INFO  --- [tContainer#8-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:31.694 INFO  --- [tContainer#8-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:31.953 INFO  --- [tContainer#4-87] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@74c41101: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:27:31.953 INFO  --- [tContainer#1-87] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4dc68c16: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:27:31.954 INFO  --- [tContainer#4-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:31.955 INFO  --- [tContainer#1-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:31.956 INFO  --- [tContainer#4-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:31.956 INFO  --- [tContainer#1-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:32.077 INFO  --- [tContainer#5-87] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2c9e9df5: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:27:32.077 INFO  --- [tContainer#7-87] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7201cca3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 01:27:32.077 INFO  --- [tContainer#5-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:32.078 INFO  --- [tContainer#7-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 01:27:32.079 INFO  --- [tContainer#5-88] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

@@ -1,0 +1,14 @@
+2024-07-01 02:18:00.546 INFO  --- [tContainer#7-89] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2f82304: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:18:00.552 INFO  --- [tContainer#1-90] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:18:00.555 INFO  --- [tContainer#7-90] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:18:00.556 INFO  --- [tContainer#5-90] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:18:00.556 INFO  --- [tContainer#7-90] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:18:00.557 INFO  --- [tContainer#1-90] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:18:03.362 INFO  --- [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-07-01 02:18:03.362 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-07-01 02:18:03.363 INFO  --- [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2024-07-01 02:18:03.435 INFO  --- [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-07-01 02:18:03.632 INFO  --- [nio-8081-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@778ba795
+2024-07-01 02:18:03.634 INFO  --- [nio-8081-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-07-01 02:18:05.014 INFO  --- [tContainer#9-90] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@52c56932: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:18:05.015 INFO  --- [tContainer#9-91] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

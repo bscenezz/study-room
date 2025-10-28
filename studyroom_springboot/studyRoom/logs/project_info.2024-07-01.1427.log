@@ -1,0 +1,16 @@
+2024-07-01 02:31:22.792 INFO  --- [Container#8-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:22.802 INFO  --- [Container#7-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:22.802 INFO  --- [Container#8-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:22.803 INFO  --- [Container#7-246] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.293 INFO  --- [Container#3-246] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4187ca1c: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:31:27.293 INFO  --- [Container#9-246] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@646af7e9: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:31:27.294 INFO  --- [Container#3-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.297 INFO  --- [Container#9-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.297 INFO  --- [Container#3-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.298 INFO  --- [Container#9-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.309 INFO  --- [Container#0-246] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1ad51c55: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:31:27.309 INFO  --- [Container#2-246] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4e3c3932: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:31:27.309 INFO  --- [Container#0-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.310 INFO  --- [Container#2-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.311 INFO  --- [Container#0-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:31:27.311 INFO  --- [Container#2-247] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

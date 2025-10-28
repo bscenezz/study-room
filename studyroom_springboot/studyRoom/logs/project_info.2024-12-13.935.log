@@ -1,0 +1,16 @@
+2024-12-13 11:08:10.138 INFO  --- [Container#9-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:10.766 INFO  --- [Container#0-452] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@53f45a4: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:08:10.766 INFO  --- [Container#0-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:10.798 INFO  --- [Container#0-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:10.843 INFO  --- [Container#3-452] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@587abd97: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:08:10.850 INFO  --- [Container#3-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:10.890 INFO  --- [Container#3-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:10.906 INFO  --- [Container#1-452] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4602d89a: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:08:10.906 INFO  --- [Container#1-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:10.922 INFO  --- [Container#1-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:11.217 INFO  --- [Container#8-452] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@70cad283: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:08:11.217 INFO  --- [Container#8-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:11.248 INFO  --- [Container#8-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:11.263 INFO  --- [Container#5-452] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3ee295c5: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:08:11.264 INFO  --- [Container#5-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:08:11.264 INFO  --- [Container#5-453] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

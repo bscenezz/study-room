@@ -1,0 +1,37 @@
+
+.container {
+  padding: 20px;
+}
+.room-header {
+  margin-bottom: 20px;
+}
+.room-title {
+  font-size: 24px;
+  font-weight: bold;
+}
+.room-info {
+  margin-bottom: 10px;
+}
+.info-label {
+  font-size: 18px;
+  color: #666;
+}
+.info-value {
+  font-size: 18px;
+  color: #333;
+}
+.room-footer {
+  margin-top: 20px;
+}
+button {
+  background-color: #007aff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  padding: 10px 20px;
+}
+.shop-img{
+	width:400rpx;
+	height: 300rpx;
+}

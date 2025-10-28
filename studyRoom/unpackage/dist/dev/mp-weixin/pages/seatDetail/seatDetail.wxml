@@ -1,0 +1,1 @@
+<view class="container"><view class="store-info"><text style="font-size:40rpx">自习室名称：{{a}}</text></view><view class="seats-container"><view wx:for="{{b}}" wx:for-item="seat" wx:key="b" class="{{['seat', seat.c && 'seat-occupied', seat.d && 'seat-selected']}}" bindtap="{{seat.e}}">{{seat.a}}</view></view><button class="confirm-button" bindtap="{{c}}">确认预订</button></view>

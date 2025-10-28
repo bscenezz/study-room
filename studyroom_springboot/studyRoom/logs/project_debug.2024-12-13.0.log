@@ -1,0 +1,321 @@
+2024-07-01 00:00:02.365 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:00:02.365 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:00:02.372 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:00:02.372 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:00:02.375 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:00:02.375 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:04:28.776 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:04:28.777 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:04:28.779 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:04:28.787 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:04:28.787 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:04:28.790 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:05:13.316 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:05:13.317 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:05:13.317 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:05:13.318 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:05:13.318 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:05:13.321 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:15:39.005 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:15:39.006 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:15:39.007 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:15:39.060 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:15:39.060 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:15:39.063 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:29:00.231 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:29:00.232 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:29:00.235 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:29:00.306 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:29:00.306 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:29:00.308 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:32:03.259 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:32:03.260 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:32:03.261 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:32:03.512 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:32:03.512 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:32:03.514 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:53:11.419 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 00:53:11.419 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 00:53:11.420 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 00:53:11.420 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 00:53:11.421 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 00:53:11.421 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 00:53:19.427 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 00:53:19.428 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: Tom3(String)
+2024-07-01 00:53:19.432 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : <==      Total: 1
+2024-07-01 01:21:16.840 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:21:16.858 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:21:16.876 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:21:16.877 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:21:16.877 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:21:16.879 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:21:23.485 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:21:23.485 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:21:23.486 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:21:23.486 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:21:23.487 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:21:23.488 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:21:50.786 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:21:50.787 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:21:50.789 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:21:51.067 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:21:51.068 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:21:51.069 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:41:57.147 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:41:57.148 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:41:57.149 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:41:57.250 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:41:57.250 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:41:57.253 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:00.585 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:00.585 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:00.587 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:00.587 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:00.589 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:00.589 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:06.037 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:06.038 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:06.040 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:06.199 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:06.200 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:06.202 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:17.168 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 01:42:17.169 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: Tom3(String)
+2024-07-01 01:42:17.170 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : <==      Total: 0
+2024-07-01 01:42:26.771 DEBUG --- [nio-8081-exec-3] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 01:42:26.771 DEBUG --- [nio-8081-exec-3] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: 22stu(String)
+2024-07-01 01:42:26.773 DEBUG --- [nio-8081-exec-3] c.g.s.r.CustomerRepository.selectList    : <==      Total: 1
+2024-07-01 01:42:27.236 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:27.237 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:27.238 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:27.547 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:27.548 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:27.550 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:41.042 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:41.043 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:41.044 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:42.262 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:42.262 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:42.262 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:42.262 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:42.264 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:42.264 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:45.242 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:45.242 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:45.242 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:45.242 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:45.244 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:45.244 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:52.112 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:52.112 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:52.112 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:52.112 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:52.113 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:52.113 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:54.198 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:54.198 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:54.199 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:58.283 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:58.283 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:42:58.284 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:58.284 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:42:58.285 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:42:58.285 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:42:59.482 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:42:59.483 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:42:59.484 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:43:01.571 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:43:01.572 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:43:01.573 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:43:01.884 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:43:01.884 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:43:01.885 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:43:02.257 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:43:02.258 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:43:02.259 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:43:02.520 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:43:02.520 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:43:02.521 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 01:43:04.306 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 01:43:04.307 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 01:43:04.308 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 01:43:04.615 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 01:43:04.615 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 01:43:04.616 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:14.238 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:01:14.239 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:01:14.241 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:01:14.282 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:14.282 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:14.284 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:19.375 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:01:19.375 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:19.375 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:01:19.375 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:19.377 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:19.377 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:01:20.084 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:20.084 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:20.085 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:20.613 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:20.614 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:20.615 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:21.277 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:01:21.277 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:01:21.278 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:01:21.286 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:21.286 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:21.287 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:22.482 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:22.483 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:22.484 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:24.615 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:24.616 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:24.617 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:26.314 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:01:26.314 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:01:26.315 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:01:26.323 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:26.323 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:26.324 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:26.893 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:26.893 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:26.894 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:29.530 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:29.531 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:29.532 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:32.406 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:01:32.407 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:01:32.408 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:01:32.711 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:32.711 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:32.712 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:01:43.057 DEBUG --- [nio-8081-exec-3] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:01:43.057 DEBUG --- [nio-8081-exec-3] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: 22stu(String)
+2024-07-01 02:01:43.058 DEBUG --- [nio-8081-exec-3] c.g.s.r.CustomerRepository.selectList    : <==      Total: 1
+2024-07-01 02:01:45.783 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:01:45.784 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:01:45.785 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:01:45.805 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:01:45.805 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:01:45.806 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:18:03.638 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:18:03.654 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:18:03.673 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:18:03.675 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:18:03.675 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:18:03.682 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:21:58.918 DEBUG --- [nio-8081-exec-4] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:21:58.919 DEBUG --- [nio-8081-exec-4] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: 22stu(String)
+2024-07-01 02:21:58.924 DEBUG --- [nio-8081-exec-4] c.g.s.r.CustomerRepository.selectList    : <==      Total: 1
+2024-07-01 02:21:59.726 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:21:59.726 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:21:59.727 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:21:59.727 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:21:59.728 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:21:59.729 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:23:25.116 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:23:25.117 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: Tom(String)
+2024-07-01 02:23:25.120 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.selectList    : <==      Total: 0
+2024-07-01 02:23:25.125 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.insert        : ==>  Preparing: INSERT INTO customer ( username, password, phone_number, sex, birthday, address ) VALUES ( ?, ?, ?, ?, ?, ? )
+2024-07-01 02:23:25.126 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.insert        : ==> Parameters: Tom(String), e10adc3949ba59abbe56e057f20f883e(String), 15876399848(String), 男(String), 2004-03-05 08:00:00.0(Timestamp), 广州(String)
+2024-07-01 02:23:25.140 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.insert        : <==    Updates: 1
+2024-07-01 02:23:38.248 DEBUG --- [nio-8081-exec-1] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:23:38.249 DEBUG --- [nio-8081-exec-1] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: Tom(String)
+2024-07-01 02:23:38.250 DEBUG --- [nio-8081-exec-1] c.g.s.r.CustomerRepository.selectList    : <==      Total: 1
+2024-07-01 02:23:38.503 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:23:38.503 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:23:38.504 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:23:38.611 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:23:38.611 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:23:38.613 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:24:03.555 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:24:03.555 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: 22stu2(String)
+2024-07-01 02:24:03.556 DEBUG --- [nio-8081-exec-2] c.g.s.r.CustomerRepository.selectList    : <==      Total: 0
+2024-07-01 02:24:14.327 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:24:14.327 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:24:14.328 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:24:14.328 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:24:14.329 DEBUG --- [nio-8081-exec-7] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:24:14.330 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:24:27.488 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:24:27.489 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:24:27.490 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:24:27.811 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:24:27.811 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:24:27.813 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:24:35.896 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:24:35.896 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:24:35.897 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:24:35.897 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:24:35.899 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:24:35.899 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:24:47.296 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectById       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE id=? AND is_delete=0
+2024-07-01 02:24:47.297 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectById       : ==> Parameters: 1(Integer)
+2024-07-01 02:24:47.299 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectById       : <==      Total: 1
+2024-07-01 02:24:55.403 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:24:55.403 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:24:55.404 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:24:55.404 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:24:55.405 DEBUG --- [nio-8081-exec-9] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:24:55.405 DEBUG --- [io-8081-exec-10] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:24:58.863 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:24:58.864 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:24:58.865 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:24:59.183 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:24:59.184 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:24:59.185 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:25:06.784 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:25:06.784 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:25:06.785 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:25:06.785 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:25:06.786 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:25:06.786 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:25:09.136 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:25:09.137 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:25:09.138 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:25:09.446 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:25:09.446 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:25:09.448 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:25:12.182 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:25:12.182 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:25:12.182 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:25:12.183 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:25:12.183 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:25:12.183 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:25:16.789 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectById       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE id=? AND is_delete=0
+2024-07-01 02:25:16.790 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectById       : ==> Parameters: 1(Integer)
+2024-07-01 02:25:16.791 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectById       : <==      Total: 1
+2024-07-01 02:25:24.213 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectById       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE id=? AND is_delete=0
+2024-07-01 02:25:24.213 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectById       : ==> Parameters: 1(Integer)
+2024-07-01 02:25:24.214 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsRepository.selectById       : <==      Total: 1
+2024-07-01 02:25:36.589 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:25:36.590 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:25:36.591 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:25:36.897 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:25:36.898 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:25:36.899 DEBUG --- [nio-8081-exec-1] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:25:49.418 DEBUG --- [nio-8081-exec-9] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:25:49.419 DEBUG --- [nio-8081-exec-9] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: Tom3(String)
+2024-07-01 02:25:49.421 DEBUG --- [nio-8081-exec-9] c.g.s.r.CustomerRepository.selectList    : <==      Total: 0
+2024-07-01 02:26:00.105 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.selectList    : ==>  Preparing: SELECT id,username,password,phone_number,customer_name,sex,birthday,address,is_delete FROM customer WHERE is_delete=0 AND (username = ?)
+2024-07-01 02:26:00.106 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.selectList    : ==> Parameters: 22stu(String)
+2024-07-01 02:26:00.107 DEBUG --- [nio-8081-exec-7] c.g.s.r.CustomerRepository.selectList    : <==      Total: 1
+2024-07-01 02:26:11.371 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:26:11.372 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:26:11.373 DEBUG --- [nio-8081-exec-4] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:26:11.690 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:26:11.692 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:26:11.693 DEBUG --- [nio-8081-exec-2] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:26:14.644 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:26:14.646 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:26:14.649 DEBUG --- [nio-8081-exec-6] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:26:21.340 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:26:21.341 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:26:21.343 DEBUG --- [nio-8081-exec-5] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5
+2024-07-01 02:26:42.520 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsTypeRepository.selectList   : ==>  Preparing: SELECT id,name,memo,is_delete FROM goods_type WHERE is_delete=0
+2024-07-01 02:26:42.521 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsTypeRepository.selectList   : ==> Parameters: 
+2024-07-01 02:26:42.522 DEBUG --- [nio-8081-exec-3] c.g.s.r.GoodsTypeRepository.selectList   : <==      Total: 3
+2024-07-01 02:26:42.841 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==>  Preparing: SELECT id,name,type_id,image,introduce,unit_price,amount,memo,is_delete,comment FROM goods WHERE is_delete=0
+2024-07-01 02:26:42.841 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : ==> Parameters: 
+2024-07-01 02:26:42.842 DEBUG --- [nio-8081-exec-8] c.g.s.r.GoodsRepository.selectList       : <==      Total: 5

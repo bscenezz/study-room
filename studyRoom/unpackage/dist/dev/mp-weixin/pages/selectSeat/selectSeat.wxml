@@ -1,0 +1,1 @@
+<view class="content"><view wx:for="{{a}}" wx:for-item="item" wx:key="e" class="shop" bindtap="{{item.f}}"><image class="shop-img" src="{{item.a}}"></image><view class="shop-introduce"><text>{{item.b}}</text><view class="topic_cont_text">{{item.c}}</view><view class="shop-row3"><view>营业时间:{{item.d}}</view></view></view></view></view>

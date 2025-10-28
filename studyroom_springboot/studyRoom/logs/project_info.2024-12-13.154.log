@@ -1,0 +1,14 @@
+2024-12-13 10:32:33.505 INFO  --- [tContainer#9-37] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@bb1ff30: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:33.506 INFO  --- [tContainer#5-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.508 INFO  --- [tContainer#8-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.509 INFO  --- [tContainer#9-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.509 INFO  --- [tContainer#9-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.521 INFO  --- [tContainer#6-37] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@131a1897: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:33.521 INFO  --- [tContainer#6-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.522 INFO  --- [tContainer#6-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.553 INFO  --- [tContainer#4-37] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1a2d4265: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:33.553 INFO  --- [tContainer#4-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.583 INFO  --- [tContainer#7-37] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@71b4ae02: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:33.583 INFO  --- [tContainer#4-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.594 INFO  --- [tContainer#7-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:33.615 INFO  --- [tContainer#7-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

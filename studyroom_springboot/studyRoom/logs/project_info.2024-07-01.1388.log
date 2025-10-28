@@ -1,0 +1,18 @@
+2024-07-01 02:29:39.344 INFO  --- [Container#3-225] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3f726a62: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:29:39.344 INFO  --- [Container#9-225] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@62e758b3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:29:39.352 INFO  --- [Container#3-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.363 INFO  --- [Container#9-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.364 INFO  --- [Container#3-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.365 INFO  --- [Container#9-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.424 INFO  --- [Container#2-225] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5558c5d6: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:29:39.424 INFO  --- [Container#0-225] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@100d71db: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:29:39.424 INFO  --- [Container#2-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.425 INFO  --- [Container#0-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.426 INFO  --- [Container#2-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.426 INFO  --- [Container#0-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.691 INFO  --- [Container#6-225] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7daf4dd: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:29:39.691 INFO  --- [Container#5-225] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@72dc628f: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-07-01 02:29:39.691 INFO  --- [Container#6-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.692 INFO  --- [Container#5-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.693 INFO  --- [Container#6-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-07-01 02:29:39.693 INFO  --- [Container#5-226] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

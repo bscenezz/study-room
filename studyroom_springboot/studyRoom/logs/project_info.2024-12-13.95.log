@@ -1,0 +1,18 @@
+2024-12-13 10:29:53.338 INFO  --- [ntContainer#0-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@42287879: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.341 INFO  --- [ntContainer#0-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.343 INFO  --- [ntContainer#0-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.400 INFO  --- [ntContainer#2-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@a2b93ee: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.400 INFO  --- [ntContainer#2-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.441 INFO  --- [ntContainer#2-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.478 INFO  --- [ntContainer#9-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@32a632d3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.479 INFO  --- [ntContainer#9-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.493 INFO  --- [ntContainer#5-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@8bc7d1d: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.493 INFO  --- [ntContainer#6-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3daf9bb8: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.493 INFO  --- [ntContainer#7-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@253f8583: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.493 INFO  --- [ntContainer#3-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7b54e843: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:29:53.494 INFO  --- [ntContainer#3-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.495 INFO  --- [ntContainer#3-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.495 INFO  --- [ntContainer#7-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.496 INFO  --- [ntContainer#6-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.509 INFO  --- [ntContainer#5-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:29:53.510 INFO  --- [ntContainer#6-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

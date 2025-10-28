@@ -1,0 +1,14 @@
+2024-12-13 10:32:38.623 INFO  --- [tContainer#8-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.646 INFO  --- [tContainer#9-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.668 INFO  --- [tContainer#6-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.679 INFO  --- [tContainer#4-38] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@37ac719b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:38.679 INFO  --- [tContainer#9-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.725 INFO  --- [tContainer#7-38] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@743cb3de: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:38.725 INFO  --- [tContainer#5-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.741 INFO  --- [tContainer#7-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.772 INFO  --- [tContainer#4-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.787 INFO  --- [tContainer#6-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.788 INFO  --- [tContainer#4-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:38.788 INFO  --- [tContainer#7-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 10:32:42.941 INFO  --- [tContainer#0-39] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3db4c2b1: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 10:32:42.941 INFO  --- [tContainer#0-40] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]

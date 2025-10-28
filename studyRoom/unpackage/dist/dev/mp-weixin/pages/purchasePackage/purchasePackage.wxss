@@ -1,0 +1,37 @@
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+.tab-title {
+  display: flex;
+  justify-content: space-around;
+  background-color: #f8f8f8;
+}
+.tab-title text {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.tab-title text.active {
+  color: #007aff;
+  border-bottom: 2px solid #007aff;
+}
+.tab-content {
+  padding: 10px;
+}
+.all-card{
+	width: 90%;
+	height: 90%;
+	background-color: #23aba0;
+	border-radius: 15rpx 15rpx 15rpx 15rpx;   
+	padding: 30rpx;
+	margin-top: 10rpx;
+}
+.vip-card{
+	width: 25%;
+	height: 10%;
+	padding: 14rpx;
+	margin-top: 20rpx;
+	background-color: #1989ab;
+	border-radius: 15rpx 15rpx 15rpx 15rpx;
+}

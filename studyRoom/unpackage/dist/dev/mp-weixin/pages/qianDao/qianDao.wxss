@@ -1,0 +1,23 @@
+
+.container.data-v-4131426d {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.signin-button.data-v-4131426d {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background-color: #007aff;
+  color: white;
+  border-radius: 4px;
+}
+.signed-in-message.data-v-4131426d {
+  font-size: 18px;
+  color: green;
+}
+.login-message.data-v-4131426d {
+  font-size: 18px;
+  color: red;
+}

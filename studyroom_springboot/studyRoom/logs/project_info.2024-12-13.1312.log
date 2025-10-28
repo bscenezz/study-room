@@ -1,0 +1,13 @@
+2024-12-13 11:24:25.750 INFO  --- [Container#3-641] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@75b3b6a4: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:24:25.757 INFO  --- [Container#3-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.759 INFO  --- [Container#3-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.860 INFO  --- [Container#5-641] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5cedb28a: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:24:25.860 INFO  --- [Container#5-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.890 INFO  --- [Container#8-641] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1e654df: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:24:25.890 INFO  --- [Container#5-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.906 INFO  --- [Container#8-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.922 INFO  --- [Container#8-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.953 INFO  --- [Container#1-641] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7c81f285: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:24:25.953 INFO  --- [Container#0-641] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@75ccdc60: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2024-12-13 11:24:25.953 INFO  --- [Container#1-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2024-12-13 11:24:25.954 INFO  --- [Container#0-642] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
